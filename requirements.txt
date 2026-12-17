@@ -2,7 +2,5 @@ flask
 requests
 beautifulsoup4
 wordcloud
-matplotlib
 pandas
-nltk
 openpyxl
